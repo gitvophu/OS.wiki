@@ -31,7 +31,7 @@ cscript //nologo c:\windows\system32\slmgr.vbs /ato | find /i "successfully" && 
 shutdown.exe /r /t 00
 ```
 
-**Bước 2 **
+**Bước 2**
 - Run file active.cmd as administrator
 
 =>>> Active thành công
