@@ -1,4 +1,4 @@
-**Bước 1: **
+**Bước 1**
 - Tạo file active.cmd, có nội dung sau:
 
 ```
@@ -31,4 +31,7 @@ cscript //nologo c:\windows\system32\slmgr.vbs /ato | find /i "successfully" && 
 shutdown.exe /r /t 00
 ```
 
-B2: Run file active.cmd as administrator
+**Bước 2 **
+- Run file active.cmd as administrator
+
+=>>> Active thành công
